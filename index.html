@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fritaz Company | Careers & Service Request</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            padding: 20px;
+            color: #333;
+        }
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        fieldset {
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        legend {
+            font-weight: bold;
+            padding: 0 10px;
+            color: #2980b9;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="url"],
+        input[type="date"],
+        input[type="time"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .inline-group {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+        .buttons {
+            text-align: center;
+            margin-top: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+        button[type="submit"] {
+            background-color: #27ae60;
+            color: white;
+        }
+        button[type="reset"] {
+            background-color: #e74c3c;
+            color: white;
+            margin-left: 10px;
+        }
+        button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <form action="#" method="post">
+        <h1>Fritaz Company Registration</h1>
+        <p style="text-align: center;">Join our growing packaging team!</p>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+            <div class="form group">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" name="full-name" required minlength="3" placeholder="Enter your full name">
+            </div>
+            <div class="form group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="example@fritaz.com">
+            </div>
+            <div class="form group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required pattern="[0-9]{10,12}" placeholder="e.g. 0712345678">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Company Details</legend>
+            <div class="form group">
+                <label for="comp name">Previous Company Name</label>
+                <input type="text" id="comp name" name="comp name" placeholder="If applicable">
+            </div>
+            <div class="form group">
+                <label for="website">Portfolio</label>
+                <input type="url" id="website" name="website" placeholder="https://yourwork.com">
+            </div>
+            <div class="form group">
+                <label for="comp size">Desired Department Size</label>
+                <select id="comp size" name="comp size">
+                    <option value="small">Small Team (1-10)</option>
+                    <option value="medium">Medium Team (11-50)</option>
+                    <option value="large">Large Warehouse (50+)</option>
+                </select>
+            </div>
+            <div class="form group">
+                <label for="industry">Industry Experience</label>
+                <input type="text" id="industry" name="industry" list="industries" placeholder="Select or type...">
+                <datalist id="industries">
+                    <option value="Manufacturing">
+                    <option value="Logistics">
+                    <option value="Design">
+                    <option value="Supply Chain">
+                </datalist>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Role Interest & Schedule</legend>
+            <div class="form group">
+                <label>Service Type (Area of Interest):</label>
+                <input type="radio" id="role1" name="role" value="packaging" required>
+                <label for="role1" style="display:inline;">Packaging Tech</label><br><br/>
+                <input type="radio" id="role2" name="role" value="design">
+                <label for="role2" style="display:inline;">Box Designer</label><br><br/>
+                <input type="radio" id="role3" name="role" value="admin">
+                <label for="role3" style="display:inline;">Admin Support</label>
+            </div>
+
+            <div class="form group">
+                <label>Preferred Contact Method:</label>
+                <input type="checkbox" id="contact1" name="contact" value="email">
+                <label for="contact1" style="display:inline;">Email</label>
+                <input type="checkbox" id="contact2" name="contact" value="phone">
+                <label for="contact2" style="display:inline;">Phone Call</label>
+            </div>
+
+            <div class="form group">
+                <label for="app date">Interview Date</label>
+                <input type="date" id="app date" name="app date" required min="2026-03-17">
+            </div>
+            <div class="form group">
+                <label for="app time">Preferred Time</label>
+                <input type="time" id="app time" name="app time" required>
+            </div>
+            <div class="form group">
+                <label for="budget">Expected Salary Range (per month)</label>
+                <input type="number" id="budget" name="budget" min="15000" max="500000" step="500">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Final Details</legend>
+            <div class="form group">
+                <label for="message">Additional Information</label>
+                <textarea id="message" name="message" rows="4" maxlength="500" placeholder="Tell us about your skills..."></textarea>
+            </div>
+            <div class="form group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms" style="display:inline;">I agree to Fritaz Company's Terms & Conditions</label>
+            </div>
+        </fieldset>
+
+        <div class="buttons">
+            <button type="submit">Submit Application</button>
+            <button type="reset">Clear Form</button>
+        </div>
+    </form>
+
+</body>
+</html>
